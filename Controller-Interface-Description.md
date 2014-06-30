@@ -5,7 +5,7 @@ The controller offers a RESTful interface which is available over the internet.
 <tr>
 <th>Endpoint</th>
 <th>Method</th>
-<th>Description**</th>
+<th>Description</th>
 <th>Example</th>
 </tr>
 
