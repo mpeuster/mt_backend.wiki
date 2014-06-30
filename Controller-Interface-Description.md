@@ -3,17 +3,17 @@ The controller offers a RESTful interface which is available over the internet.
 
 <table>
 <tr>
-<td>**Endpoint**</td>
-<td>**Method**</td>
-<td>**Description**</td>
-<td>**Example**</td>
+<th>**Endpoint**</th>
+<th>**Method**</th>
+<th>**Description**</th>
+<th>**Example**</th>
 </tr>
 
 <tr>
-<td>**Endpoint**</td>
-<td>**Method**</td>
-<td>**Description**</td>
-<td>**Example**</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 
 </table>
