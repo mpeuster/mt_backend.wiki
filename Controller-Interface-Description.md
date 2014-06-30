@@ -10,10 +10,19 @@ The controller offers a RESTful interface which is available over the internet.
 </tr>
 
 <tr>
+<td>/api/ue</td>
+<td>POST</td>
+<td>Registers user equipment in the system. Creates the context of the UE which can later be updated. Returns an ID to access the context of this UE.</td>
+<td></td>
+</tr>
+
+<!--
+<tr>
 <td></td>
 <td></td>
 <td></td>
 <td></td>
 </tr>
+//-->
 
 </table>
