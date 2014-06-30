@@ -38,7 +38,7 @@ The controller offers a RESTful interface which is available over the internet.
 </tr>
 
 <tr>
-<td><tt>/api/ue/{id}</tt></td>
+<td><tt>/api/ue/<{id}></tt></td>
 <td>DELETE</td>
 <td></td>
 <td></td>
