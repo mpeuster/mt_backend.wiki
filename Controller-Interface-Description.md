@@ -1,4 +1,11 @@
-The controller offers a RESTful interface which is available over the internet.
+The controller offers a RESTful interface which is available over the internet and over the local network.
+
+This interface can be used by three components:
+
+* **UE --> Controller:** UE registers itself and updates its context (status) e.g. display on/off or stream on/off.
+* **Location Service --> Controller:** The 3rd party location service can inject location information of registered UE.
+* **GUI <-- Controller:** The GUI can use this interface to pull the current system state e.g. the context of the UEs or the status of the access points.
+
 
 ## User Equipment
 
@@ -13,31 +20,31 @@ The controller offers a RESTful interface which is available over the internet.
 <tr>
 <td><tt>/api/ue</tt></td>
 <td>POST</td>
-<td>Registers user equipment in the system. Creates the context of the UE which can later be updated. Returns an ID to access the context of this UE.</td>
+<td>Registers user equipment in the system. Creates the context of the UE which can later be updated by a PUT request. Returns an URL (with ID) to access the context of this UE.</td>
 </tr>
 
 <tr>
 <td><tt>/api/ue</tt></td>
 <td>GET</td>
-<td></td>
+<td>Returns a list of URLs for all currently registered UE.</td>
 </tr>
 
 <tr>
 <td><tt>/api/ue/{id}</tt></td>
 <td>GET</td>
-<td></td>
+<td>Returns the complete context (status) of the UE specified by the ID argument.</td>
 </tr>
 
 <tr>
 <td><tt>/api/ue/{id}</tt></td>
 <td>PUT</td>
-<td></td>
+<td>Updates the context of a already registered UE.</td>
 </tr>
 
 <tr>
 <td><tt>/api/ue/{id}</tt></td>
 <td>DELETE</td>
-<td></td>
+<td>Removes a UE from the system and deletes its context.</td>
 </tr>
 </table>
 
@@ -76,7 +83,7 @@ This interface also provides the current status of the access points which can b
 <tr>
 <td><tt>/api/accesspoints</tt></td>
 <td>GET</td>
-<td>Returns a list of assigned access points.</td>
+<td>Returns a list (URLs) of attached access points.</td>
 </tr>
 
 <tr>
