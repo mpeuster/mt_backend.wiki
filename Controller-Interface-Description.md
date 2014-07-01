@@ -18,31 +18,31 @@ This interface can be used by three components:
 </tr>
 
 <tr>
-<td><tt>/api/ue</tt></td>
+<td><code>/api/ue</code></td>
 <td>POST</td>
 <td>Registers user equipment in the system. Creates context of UE which can later be updated by a PUT request. Returns an URL (with ID) to access the context of this UE.</td>
 </tr>
 
 <tr>
-<td><tt>/api/ue</tt></td>
+<td><code>/api/ue</code></td>
 <td>GET</td>
 <td>Returns a list of URLs for all currently registered UE.</td>
 </tr>
 
 <tr>
-<td><tt>/api/ue/{id}</tt></td>
+<td><code>/api/ue/{id}</code></td>
 <td>GET</td>
 <td>Returns the complete context (status) of the UE specified by the ID argument.</td>
 </tr>
 
 <tr>
-<td><tt>/api/ue/{id}</tt></td>
+<td><code>/api/ue/{id}</code></td>
 <td>PUT</td>
 <td>Updates the context of a already registered UE.</td>
 </tr>
 
 <tr>
-<td><tt>/api/ue/{id}</tt></td>
+<td><code>/api/ue/{id}</code></td>
 <td>DELETE</td>
 <td>Removes a UE from the system and deletes its context.</td>
 </tr>
@@ -50,6 +50,39 @@ This interface can be used by three components:
 
 
 ### Messages
+
+#### POST <code>/api/ue</code> and PUT <code>/api/ue/{id}</code>
+* Request:
+```json
+{
+    "device_id": "device-identifier-1",
+    "location_service_id": "node1",
+    "position_x": 0,
+    "position_y": 0,
+    "display_state": 0,
+    "active_application": "com.android.browser",
+}
+```
+TODO: Extend this: How is ongoing data transmission (e.g. video stream) on UE described? Receiving yes/no? Bytes/s?
+* Response (POST):
+```json
+[
+"/api/ue/9d7034c5008b11e4b714c8bcc8a0a80d"
+]
+```
+* Response (PUT): No data (HTTP Status: 204)
+
+#### GET <code>/api/ue</code>
+* Response:
+```json
+[
+"/api/ue/9d7034c5008b11e4b714c8bcc8a0a80d",
+"/api/ue/5e8e61d100fd11e4bfafc8bcc8a0a80d",
+"/api/ue/57ae409e00fd11e4a3dec8bcc8a0a80d"
+]
+```
+
+
 
 ## 3rd Party Location Service
 We will use a 3rd party location service in the demo. So the location of a UE is not transmitted within context updates done by the UE. To make the integration of the location service easier an additional endpoint for location updates is provided. Each update contains an identifier, which is used to map locations to UEs.
@@ -62,7 +95,7 @@ We will use a 3rd party location service in the demo. So the location of a UE is
 </tr>
 
 <tr>
-<td><tt>/api/location</tt></td>
+<td><code>/api/location</code></td>
 <td>POST</td>
 <td>Delivers new location data. The location is mapped to the UE which has the same location identifier. If there is no matching UE in the system this call will not change anything.</td>
 </tr>
@@ -81,13 +114,13 @@ This interface also provides the current status of the access points which can b
 </tr>
 
 <tr>
-<td><tt>/api/accesspoints</tt></td>
+<td><code>/api/accesspoints</code></td>
 <td>GET</td>
 <td>Returns a list (URLs) of attached access points.</td>
 </tr>
 
 <tr>
-<td><tt>/api/accesspoints/{id}</tt></td>
+<td><code>/api/accesspoints/{id}</code></td>
 <td>GET</td>
 <td>Returns the current status of an access point.</td>
 </tr>
@@ -103,4 +136,3 @@ This interface also provides the current status of the access points which can b
 <td></td>
 </tr>
 //-->
-
