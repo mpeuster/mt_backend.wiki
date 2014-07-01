@@ -20,7 +20,7 @@ This interface can be used by three components:
 <tr>
 <td><tt>/api/ue</tt></td>
 <td>POST</td>
-<td>Registers user equipment in the system. Creates the context of the UE which can later be updated by a PUT request. Returns an URL (with ID) to access the context of this UE.</td>
+<td>Registers user equipment in the system. Creates context of UE which can later be updated by a PUT request. Returns an URL (with ID) to access the context of this UE.</td>
 </tr>
 
 <tr>
@@ -52,7 +52,7 @@ This interface can be used by three components:
 ### Messages
 
 ## 3rd Party Location Service
-We will use a 3rd party location service in the demo. So the location of a UE is not transmitted within context updates of the UEs. To make the integration of the location service easier an additional endpoint for location updates is provided. Each update contains an identifier, which is used to map locations to UEs.
+We will use a 3rd party location service in the demo. So the location of a UE is not transmitted within context updates done by the UE. To make the integration of the location service easier an additional endpoint for location updates is provided. Each update contains an identifier, which is used to map locations to UEs.
 
 <table>
 <tr>
@@ -64,7 +64,7 @@ We will use a 3rd party location service in the demo. So the location of a UE is
 <tr>
 <td><tt>/api/location</tt></td>
 <td>POST</td>
-<td>Delivers new location data. The location is mapped to the UE which has the same location identifier. If there is no matching UE registered with the system this call will not change anything.</td>
+<td>Delivers new location data. The location is mapped to the UE which has the same location identifier. If there is no matching UE in the system this call will not change anything.</td>
 </tr>
 </table>
 
