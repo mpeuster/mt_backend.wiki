@@ -82,6 +82,21 @@ TODO: Extend this: How is ongoing data transmission (e.g. video stream) on UE de
 ]
 ```
 
+#### GET <code>/api/ue/{id}</code>
+* Response:
+```json
+{
+    "uuid": "5e8e61d100fd11e4bfafc8bcc8a0a80d",
+    "device_id": "device-identifier-1",
+    "location_service_id": "node1",
+    "position_x": 1234,
+    "position_y": 678,
+    "display_state": 0,
+    "active_application": "com.android.browser",
+    "assigned_accesspoint": "/api/accesspoints/57ae409e00fd11e4a3dec8bcc8a0a80d",
+}
+```
+TODO: Extend this...
 
 
 ## 3rd Party Location Service
