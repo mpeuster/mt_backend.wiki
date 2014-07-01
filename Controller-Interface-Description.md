@@ -117,6 +117,17 @@ We will use a 3rd party location service in the demo. So the location of a UE is
 </table>
 
 ### Messages
+#### POST <code>/api/location</code>
+* Request:
+```json
+{
+    "location_service_id": "node1",
+    "position_x": 0,
+    "position_y": 0,
+}
+```
+TODO: What is the correct location format of the location service?
+* Response: No data (HTTP Status: 204)
 
 ## Access Point Status
 This interface also provides the current status of the access points which can be used for the demonstration GUI.
@@ -142,12 +153,30 @@ This interface also provides the current status of the access points which can b
 </table>
 
 ### Messages
+#### GET <code>/api/accesspoints</code>
+* Response:
+```json
+[
+"/api/accesspoints/9d7034c5008b11e4b714c8bcc8a0a80d",
+"/api/accesspoints/5e8e61d100fd11e4bfafc8bcc8a0a80d",
+"/api/accesspoints/57ae409e00fd11e4a3dec8bcc8a0a80d"
+]
+```
 
+#### GET <code>/api/accesspoints/{id}</code>
+* Response:
+```json
+{
+    "uuid": "5e8e61d100fd11e4bfafc8bcc8a0a80d",
+    "accesspoint_id": "accesspoint-1",
+    "position_x": 1234,
+    "position_y": 678,
+    "power_state": 0,
+    "assigned_ue": [
+        "/api/ue/57ae409e00fd11e4a3dec8bcc8a0a80d",
+        "/api/ue/5e8e61d100fd11e4bfafc8bcc8a0a80d",
+    ],
+}
+```
+TODO: Which AP states do we have? On/Off? More?
 
-<!--
-<tr>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-//-->
