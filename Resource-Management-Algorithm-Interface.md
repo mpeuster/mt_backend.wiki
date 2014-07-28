@@ -1,3 +1,18 @@
+The algorithm plugin is implemented as a Python class which inherits from "base.BaseAlgorithm". It should overwrite the `compute(...)` method which is called when something is changed in the system (e.g. UE position update). This method gets two lists as its arguments. 
+
+* The first list contains all UEs which are currently registered in the system. Each UE is represented by a dict which has the same structure like the JSON responses of the public REST API (see: ). So, each UE dict contains the complete state information of a UE.
+
+* The second list contains all access points which are currently connected to the controller. Again, each AP in the list is represented by a dict with the same structure like the JSON responses of the public REST API (see: ).
+
+
+This method returns a tuple of two dictionaries: `(power_states_dict, assignment_dict)`
+
+* `power_states_dict`: Contains the power state of all access points (on/off).
+* `assignment_dict`: Contains the assignment between the UEs and the APs. With UE uuid as key and the uuid of the assigned AP as the value.
+
+The result is separated in these two dicts, so that a management algorithm can switch on (or keep switched on) access points even when there are no UEs assigned to them. When the result is returned, the controller will change the system state and trigger e.g. AP power on/off actions.
+
+
 ```python
 class SimpleNearestApAlgorithm(base.BaseAlgorithm):
 
