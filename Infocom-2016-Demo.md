@@ -12,35 +12,35 @@
 </tr>
 <tr>
 <td>Controller VM</td>
-<td>10.10.10.202<br>?(to internet)</td>
+<td>10.10.10.202/24<br>?(to internet)</td>
 <td>-</td>
 <td>-</td>
 <td>-</td>
 </tr>
 <tr>
 <td>LED Controller</td>
-<td>10.10.10.99</td>
+<td>10.10.10.99/24</td>
 <td>-</td>
 <td>-</td>
 <td>need DHCP? TODO!</td>
 </tr>
 <tr>
 <td>AP1: green01</td>
-<td>10.10.10.1</td>
+<td>10.10.10.1/24</td>
 <td>green01</td>
 <td>TODO</td>
 <td>-</td>
 </tr>
 <tr>
 <td>AP2: green02</td>
-<td>10.10.10.2</td>
+<td>10.10.10.2/24</td>
 <td>green02</td>
 <td>TODO</td>
 <td>-</td>
 </tr>
 <tr>
 <td>AP3: green03</td>
-<td>10.10.10.3</td>
+<td>10.10.10.3/24</td>
 <td>green03</td>
 <td>TODO</td>
 <td>-</td>
@@ -48,7 +48,7 @@
 
 <tr>
 <td>UE1 (UPB Sandy)</td>
-<td>10.10.10.11</td>
+<td>10.10.10.11/24</td>
 <td>-</td>
 <td>-</td>
 <td>-</td>
@@ -56,7 +56,7 @@
 
 <tr>
 <td>UE1 (UPB Chantal)</td>
-<td>10.10.10.12</td>
+<td>10.10.10.12/24</td>
 <td>-</td>
 <td>-</td>
 <td>(optional)</td>
