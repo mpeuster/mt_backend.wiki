@@ -45,6 +45,22 @@
 <td>TODO</td>
 <td>-</td>
 </tr>
+
+<tr>
+<td>UE1 (UPB Sandy)</td>
+<td>10.10.10.11</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>UE1 (UPB Chantal)</td>
+<td>10.10.10.12</td>
+<td>-</td>
+<td>-</td>
+<td>(optional)</td>
+</tr>
 </table>
 
 ## Access Points
