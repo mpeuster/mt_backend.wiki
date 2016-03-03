@@ -12,7 +12,7 @@
 </tr>
 <tr>
 <td>Controller VM</td>
-<td>10.10.10.202/24<br>?(to internet)</td>
+<td>10.10.10.210/24<br>?(to internet)</td>
 <td>-</td>
 <td>-</td>
 <td>-</td>
@@ -62,6 +62,14 @@
 <td>(optional)</td>
 </tr>
 </table>
+
+## GreenTouch VM
+
+### Network
+
+* eth0
+* eth1
+* eth2
 
 ## Access Points
 
