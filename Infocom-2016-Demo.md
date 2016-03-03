@@ -115,3 +115,10 @@ logger_syslog_level=1
 logger_stdout=-1
 logger_stdout_level=1
 ```
+
+### Public SSH Key
+This key has to be added into `.ssh/autorized_keys`file on each AP.
+
+```
+TODO add key here
+```
