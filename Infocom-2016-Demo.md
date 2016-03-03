@@ -29,21 +29,21 @@
 <td>10.10.10.1/24</td>
 <td>green01</td>
 <td>TODO</td>
-<td>-</td>
+<td>U: root<br>P: gr33ntouch</td>
 </tr>
 <tr>
 <td>AP2: green02</td>
 <td>10.10.10.2/24</td>
 <td>green02</td>
 <td>TODO</td>
-<td>-</td>
+<td>U: root<br>P: gr33ntouch</td>
 </tr>
 <tr>
 <td>AP3: green03</td>
 <td>10.10.10.3/24</td>
 <td>green03</td>
 <td>TODO</td>
-<td>-</td>
+<td>U: root<br>P: gr33ntouch</td>
 </tr>
 
 <tr>
