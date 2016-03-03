@@ -2,9 +2,47 @@
 
 ## General
 
+<table>
+<tr>
+<th>Machine</th>
+<th>Networks</th>
+<th>SSH Shortcut</th>
+<th>BSSID</th>
+</tr>
+<tr>
+<td>Controller VM</td>
+<td>10.10.10.202<br>?(to internet)</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>AP1: green01</td>
+<td>10.10.10.1</td>
+<td>green01</td>
+<td>TODO</td>
+</tr>
+<tr>
+<td>AP2: green02</td>
+<td>10.10.10.2</td>
+<td>green02</td>
+<td>TODO</td>
+</tr>
+<tr>
+<td>AP3: green03</td>
+<td>10.10.10.3</td>
+<td>green03</td>
+<td>TODO</td>
+</tr>
+</table>
 
 ## Access Points
 
+### Wi-Fi
+
+* SSID: BCG2Demo
+* PSK: gr33ntouch
+
+### hostapd config
 /ets/hostapd/hostapd.conf
 ```
 interface=wlan0
