@@ -8,10 +8,19 @@
 <th>Networks</th>
 <th>SSH Shortcut</th>
 <th>BSSID</th>
+<th>Other</th>
 </tr>
 <tr>
 <td>Controller VM</td>
 <td>10.10.10.202<br>?(to internet)</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>LED Controller</td>
+<td>10.10.10.99</td>
+<td>-</td>
 <td>-</td>
 <td>-</td>
 </tr>
@@ -20,18 +29,21 @@
 <td>10.10.10.1</td>
 <td>green01</td>
 <td>TODO</td>
+<td>-</td>
 </tr>
 <tr>
 <td>AP2: green02</td>
 <td>10.10.10.2</td>
 <td>green02</td>
 <td>TODO</td>
+<td>-</td>
 </tr>
 <tr>
 <td>AP3: green03</td>
 <td>10.10.10.3</td>
 <td>green03</td>
 <td>TODO</td>
+<td>-</td>
 </tr>
 </table>
 
