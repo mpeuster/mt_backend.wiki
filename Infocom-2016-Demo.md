@@ -22,7 +22,7 @@
 <td>10.10.10.99</td>
 <td>-</td>
 <td>-</td>
-<td>-</td>
+<td>need DHCP? TODO!</td>
 </tr>
 <tr>
 <td>AP1: green01</td>
