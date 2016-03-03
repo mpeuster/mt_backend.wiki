@@ -12,7 +12,7 @@
 </tr>
 <tr>
 <td>Controller VM</td>
-<td>10.10.10.210/24<br>?(to internet)</td>
+<td>eth1: 10.10.10.210/24<br>eth0: DHCP (VBox NAT)</td>
 <td>-</td>
 <td>-</td>
 <td>-</td>
@@ -67,9 +67,8 @@
 
 ### Network
 
-* eth0
-* eth1
-* eth2
+* eth0: NAT DHCP from VirtualBox host (to have a internet connection)
+* eth1: Bridged to host interface connected to testbed (static: 10.10.10.210/24)
 
 ## Access Points
 
