@@ -67,15 +67,27 @@
 
 ### Network
 
+The VM now has two network interfaces. One configured as VirtualBox NAT adapter to have a internet connection to the outside and one configured as VirtualBox bridge adapter to be connected to the local testbed network.
+
+_Note:_ Not sure what happens when importing the VM! It may be necessary to redo these VirtualBox configurations.
+
 * eth0: NAT DHCP from VirtualBox host (to have a internet connection)
 * eth1: Bridged to host interface connected to testbed (static: 10.10.10.210/24)
 
 ## Access Points
 
+The following section describes the setup of the access points. Each of them is a normal PC (or RPi) with `hostapd` running on it in bridge mode (layer 2 bridge to ethernet interface). These access points do not provide any special functionality.
+
 ### Wi-Fi
 
 * SSID: BCG2Demo
 * PSK: gr33ntouch
+
+### hostapd
+
+Some resources about setting up `hostapd`:
+
+* bla
 
 ### hostapd config
 /ets/hostapd/hostapd.conf
