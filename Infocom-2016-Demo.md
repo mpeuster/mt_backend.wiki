@@ -88,6 +88,7 @@ The following section describes the setup of the access points. Each of them is 
 Some resources about setting up `hostapd`:
 
 * [Tutorial 1](http://www.instructables.com/id/How-to-make-a-WiFi-Access-Point-out-of-a-Raspberry/?ALLSTEPS)
+* [Tutorial 2](https://www.raspberrypi.org/forums/viewtopic.php?f=63&t=30935)
 * 
 
 ### hostapd config
