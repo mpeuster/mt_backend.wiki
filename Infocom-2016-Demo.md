@@ -92,9 +92,11 @@ Some resources about setting up `hostapd`:
 ### hostapd config
 /ets/hostapd/hostapd.conf
 ```
+# specify the wifi interface
 interface=wlan0
 driver=nl80211
-bridge=bridge
+# specify the bridge interface for bridge operation
+bridge=bridge0
 
 country_code=DE
 ieee80211d=1
