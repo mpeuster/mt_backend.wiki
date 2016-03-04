@@ -87,7 +87,8 @@ The following section describes the setup of the access points. Each of them is 
 
 Some resources about setting up `hostapd`:
 
-* bla
+* [Tutorial 1](http://www.instructables.com/id/How-to-make-a-WiFi-Access-Point-out-of-a-Raspberry/?ALLSTEPS)
+* 
 
 ### hostapd config
 /ets/hostapd/hostapd.conf
@@ -135,6 +136,27 @@ logger_syslog=-1
 logger_syslog_level=1
 logger_stdout=-1
 logger_stdout_level=1
+```
+
+### Network config /etc/network/interfaces
+
+```
+auto lo
+iface lo inet loopback
+
+auto eth0
+iface eth0 inet manual
+
+auto wlan0
+iface wlan0 inet manual
+
+auto bridge
+iface bridge inet dhcp
+	bridge_ports eth0 wlan0
+        address 10.10.10.1
+        netmask 255.255.255.0
+        gateway 10.10.10.210
+
 ```
 
 ### Public SSH Key
