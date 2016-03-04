@@ -76,7 +76,7 @@ _Note:_ Not sure what happens when importing the VM! It may be necessary to redo
 
 ## Access Points
 
-The following section describes the setup of the access points. Each of them is a normal PC (or RPi) with `hostapd` running on it in bridge mode (layer 2 bridge to ethernet interface). These access points do not provide any special functionality.
+The following section describes the setup of the access points. Each of them is a normal PC (or RPi) with `hostapd` running on it in bridge mode _(layer 2 bridge to ethernet interface)_. These access points do not provide any special functionality.
 
 ### Wi-Fi
 
