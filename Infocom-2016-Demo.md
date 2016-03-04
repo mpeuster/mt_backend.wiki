@@ -132,7 +132,7 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC9avqGL22oIccihw5ikQOIU6q5WG/loBvQbc5ziMzo
 
 ## Test UPB access point Manager with new access point setup
 
-The following steps describe how to test if the new access points work together with UPB's access point manger. 
+The following steps describe how to test if the new access points work together with UPB's access point manger. Before doing these tests, check if the APs are reachable from the controller VM: `ping 10.10.10.1 - 3`.
 
 * `cd Desktop/BCG_DEMO/mt_backend/ap_manager`
 * `python upb_apmanager.py -v -l debug -a start -c config_infocom.json`
