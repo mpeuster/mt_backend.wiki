@@ -151,7 +151,7 @@ auto wlan0
 iface wlan0 inet manual
 
 auto bridge
-iface bridge inet dhcp
+iface bridge inet static
 	bridge_ports eth0 wlan0
         address 10.10.10.1
         netmask 255.255.255.0
