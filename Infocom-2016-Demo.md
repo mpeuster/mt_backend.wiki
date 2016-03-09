@@ -200,3 +200,8 @@ A IPython console comes up. Enter the following commands to register some UEs an
 2. <code>RU.run()</code>
 
 This will randomly update the UE location/traffic data until you abort it.
+
+# TODOss / Problems
+
+* <code>./init_demo.sh</code>: ./jetty not found! This was the MobiMESH controller? Shouldn't be a problem, right?
+* ...
