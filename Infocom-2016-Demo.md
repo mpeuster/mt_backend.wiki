@@ -47,7 +47,7 @@
 </tr>
 
 <tr>
-<td>UE1 (UPB Sandy)</td>
+<td>UE1 (Sandy)</td>
 <td>10.10.10.11/24</td>
 <td>-</td>
 <td>-</td>
@@ -55,7 +55,7 @@
 </tr>
 
 <tr>
-<td>UE1 (UPB Chantal)</td>
+<td>UE1 (Chantal)</td>
 <td>10.10.10.12/24</td>
 <td>-</td>
 <td>-</td>
