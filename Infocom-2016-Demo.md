@@ -185,3 +185,18 @@ Start a second terminal and check the REST API of the access point manager:
 * `curl 127.0.0.1:6682/api/network/accesspoint/e60db822c51d330bbf6954f306941678/stats`
  * Response: `{"aps": [{"txbyte": 748644, "name": "wlan0", "rxbyte": 353270, "timestamp": 1457093744.035127, "txpkt": 0, "rxpkt": 0}]}`
  * TODO: This one might be critical because it parses `ifconfig` output after executing the command via SSH on the access point. A different `ifconfig` versions might cause trouble here. This is why we have to check this before Infocom. 
+
+## Test setup with "fake UE tool"
+
+The following steps describe how you can test the setup without having a real smartphone connected to the system.
+
+1. <code>./init_demo.sh</code>
+2. Start the GUI
+3. Run: <code>python mt_backend/misc/dev_client.py</code>
+
+A IPython console comes up. Enter the following commands to register some UEs and trigger a random update mechanism:
+
+1. <code>UE.register()</code>
+2. <code>RU.run()</code>
+
+This will randomly update the UE location/traffic data until you abort it.
