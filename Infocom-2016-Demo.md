@@ -22,7 +22,7 @@
 <td>10.10.10.199/24</td>
 <td>-</td>
 <td>-</td>
-<td>DHCP from VM only for MAC `ac:cf:23:28:a3:f2`</td>
+<td>DHCP from VM only for MAC <code>ac:cf:23:28:a3:f2</code></td>
 </tr>
 <tr>
 <td>AP1: green01</td>
