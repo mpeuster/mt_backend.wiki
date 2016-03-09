@@ -19,10 +19,10 @@
 </tr>
 <tr>
 <td>LED Controller</td>
-<td>10.10.10.99/24</td>
+<td>10.10.10.199/24</td>
 <td>-</td>
 <td>-</td>
-<td>need DHCP? TODO!</td>
+<td>DHCP from VM only for MAC `ac:cf:23:28:a3:f2`</td>
 </tr>
 <tr>
 <td>AP1: green01</td>
