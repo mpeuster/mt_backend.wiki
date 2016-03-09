@@ -201,6 +201,12 @@ A IPython console comes up. Enter the following commands to register some UEs an
 
 This will randomly update the UE location/traffic data until you abort it.
 
+## Setup port forwarding
+
+The controller VM contains a preconfigured port forwarding script that connects to `peu-srv.de` and listens to port `6680` for incoming connections from the UE application.
+
+* run: `./start_ssh_portforewarding.sh` and keep the terminal window open
+
 # TODOss / Problems
 
 * <code>./init_demo.sh</code>: ./jetty not found! This was the MobiMESH controller? Shouldn't be a problem, right?
