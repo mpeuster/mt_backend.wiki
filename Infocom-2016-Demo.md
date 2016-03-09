@@ -207,6 +207,19 @@ The controller VM contains a preconfigured port forwarding script that connects 
 
 * run: `./start_ssh_portforewarding.sh` and keep the terminal window open
 
+# Demo Startup Walkthrough
+
+1. Start VM
+2. Check network connectivity
+ * APs: `ping 10.10.10.1` - `ping 10.10.10.3`
+ * LED ctrl: `ping 10.10.10.199`
+ * Internet: `ping www.peu-srv.de`
+3. Start port forwarding: `./start_ssh_portforewarding.sh` (keep open)
+4. Start iperf server: `./start_ssh_portforewarding.sh ` (keep open)
+5. Initialize demo (localization, controller, ...): `./init_demo.sh`
+6. Run POLIMI GUI: Eclipse -> Run -> Laura Manager
+7. (optional) Run UPB Web-GUI: Desktop -> UPB Dashboard (connect button top-right)
+
 # TODOss / Problems
 
 * <code>./init_demo.sh</code>: ./jetty not found! This was the MobiMESH controller? Shouldn't be a problem, right?
