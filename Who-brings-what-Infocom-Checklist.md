@@ -31,14 +31,14 @@
 </tr>
 
 <tr>
-<td>Network cable (5m)</td>
+<td>Network cable (5m) to 2 remote APs</td>
 <td>2</td>
 <td>?</td>
 </tr>
 
 
 <tr>
-<td>Network cable (1m)</td>
+<td>Network cable (1m) to controller and 1 AP</td>
 <td>3</td>
 <td>?</td>
 </tr>
@@ -56,7 +56,7 @@
 </tr>
 
 <tr>
-<td>Power multiplier (2port)</td>
+<td>Power multiplier (>= 2port) located at each remote AP (AP+Bulb)</td>
 <td>2</td>
 <td>?</td>
 </tr>
@@ -123,9 +123,9 @@
 
 
 <tr>
+<td>USB Hub (we need more than two ports)</td>
 <td>-</td>
-<td>-</td>
-<td>-</td>
+<td>UPB</td>
 </tr>
 
 <tr>
