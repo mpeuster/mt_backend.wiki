@@ -86,6 +86,43 @@
 </tr>
 
 <tr>
+<td>Ductape</td>
+<td>1</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>US Power Adapter (use one and multiply with EU cables)</td>
+<td>1</td>
+<td>UPB</td>
+</tr>
+
+<tr>
+<td>Localization nodes</td>
+<td>?</td>
+<td>POLIMI</td>
+</tr>
+
+<tr>
+<td>Localization receiver</td>
+<td>1</td>
+<td>POLIMI</td>
+</tr>
+
+<tr>
+<td>Localization batteries</td>
+<td>?</td>
+<td>POLIMI</td>
+</tr>
+
+<tr>
+<td>SIM Card</td>
+<td>1</td>
+<td>BUY/?/UPB</td>
+</tr>
+
+
+<tr>
 <td>-</td>
 <td>-</td>
 <td>-</td>
@@ -97,4 +134,9 @@
 <td>-</td>
 </tr>
 
+<tr>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+</tr>
 </table>
