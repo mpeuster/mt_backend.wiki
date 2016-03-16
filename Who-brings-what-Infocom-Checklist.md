@@ -25,7 +25,7 @@
 </tr>
 
 <tr>
-<td>Add. USB Network Card</td>
+<td>Additional USB Network Card (to have 2 cable interfaces at controller node)</td>
 <td>1</td>
 <td>UPB</td>
 </tr>
