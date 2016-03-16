@@ -44,7 +44,7 @@
 </tr>
 
 <tr>
-<td>Switch 5port</td>
+<td>Switch (>= 5port)</td>
 <td>1</td>
 <td>?</td>
 </tr>
@@ -129,9 +129,9 @@
 </tr>
 
 <tr>
-<td>-</td>
-<td>-</td>
-<td>-</td>
+<td>Presentation Material (needed?)</td>
+<td>?</td>
+<td>?</td>
 </tr>
 
 <tr>
