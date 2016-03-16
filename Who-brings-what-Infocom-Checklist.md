@@ -1,4 +1,22 @@
+## Setup
 
+```
+                      (AP1)         
+                        |
+(AP2) <---- 5m ----> Switch <---- 5m ----> (AP3)
+                        |
+                   (Controller)
+
+
+
+
+                    (Bulb1)
+                       |
+(Bulb2) <--- 5m ---> Power <--- 5m ---> (Bulb3)
+
+```
+
+## List
 <table>
 <tr>
 <td>What?</td>
