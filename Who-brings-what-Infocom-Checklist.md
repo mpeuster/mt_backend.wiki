@@ -7,40 +7,82 @@
 </tr>
 
 <tr>
-<td>-</td>
-<td>-</td>
-<td>-</td>
+<td>Access Points</td>
+<td>3</td>
+<td>POLIMI</td>
 </tr>
 
 <tr>
-<td>-</td>
-<td>-</td>
-<td>-</td>
+<td>Access Point Power Adapter</td>
+<td>3</td>
+<td>POLIMI</td>
 </tr>
 
 <tr>
-<td>-</td>
-<td>-</td>
-<td>-</td>
+<td>Controller Laptop (with VM)</td>
+<td>1</td>
+<td>UPB/POLIMI</td>
 </tr>
 
 <tr>
-<td>-</td>
-<td>-</td>
-<td>-</td>
+<td>Add. USB Network Card</td>
+<td>1</td>
+<td>UPB</td>
 </tr>
 
 <tr>
-<td>-</td>
-<td>-</td>
-<td>-</td>
+<td>Network cable (5m)</td>
+<td>2</td>
+<td>?</td>
 </tr>
 
 
 <tr>
-<td>-</td>
-<td>-</td>
-<td>-</td>
+<td>Network cable (1m)</td>
+<td>3</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>Switch 5port</td>
+<td>1</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>Power multiplier (5port)</td>
+<td>2</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>Power multiplier (2port)</td>
+<td>2</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>Power extension (5m)</td>
+<td>2</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>LED Bulbs + Cable</td>
+<td>3</td>
+<td>UPB</td>
+</tr>
+
+<tr>
+<td>LED Controller</td>
+<td>1</td>
+<td>UPB</td>
+</tr>
+
+<tr>
+<td>User Equipment</td>
+<td>1</td>
+<td>UPB</td>
 </tr>
 
 <tr>
