@@ -139,6 +139,12 @@
 <td>BUY/?/UPB</td>
 </tr>
 
+<tr>
+<td>SIM Card Adaptor (nano/micro)</td>
+<td>1</td>
+<td>UPB</td>
+</tr>
+
 
 <tr>
 <td>USB Hub (we need more than two ports)</td>
