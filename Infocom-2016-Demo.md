@@ -28,7 +28,7 @@
 <td>AP1: green01</td>
 <td>10.10.10.1/24</td>
 <td>green01</td>
-<td>TODO</td>
+<td>b8:27:eb:70:6d:75</td>
 <td>U: root<br>P: gr33ntouch</td>
 </tr>
 <tr>
