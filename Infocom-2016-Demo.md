@@ -183,7 +183,6 @@ Start a second terminal and check the REST API of the access point manager:
 
 * `curl 127.0.0.1:6682/api/network/accesspoint/e60db822c51d330bbf6954f306941678/stats`
  * Response: `{"aps": [{"txbyte": 748644, "name": "wlan0", "rxbyte": 353270, "timestamp": 1457093744.035127, "txpkt": 0, "rxpkt": 0}]}`
- * TODO: This one might be critical because it parses `ifconfig` output after executing the command via SSH on the access point. A different `ifconfig` versions might cause trouble here. This is why we have to check this before Infocom. 
 
 ## Test setup with "fake UE tool"
 
