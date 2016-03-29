@@ -35,7 +35,7 @@
 <td>AP2: green02</td>
 <td>10.10.10.2/24</td>
 <td>green02</td>
-<td>TODO</td>
+<td>b8:27:eb:ee:b5:df</td>
 <td>U: root<br>P: gr33ntouch</td>
 </tr>
 <tr>
