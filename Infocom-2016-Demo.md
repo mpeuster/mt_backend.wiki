@@ -42,7 +42,7 @@
 <td>AP3: green03</td>
 <td>10.10.10.3/24</td>
 <td>green03</td>
-<td>TODO</td>
+<td>b8:27:eb:fe:dd:24</td>
 <td>U: root<br>P: gr33ntouch</td>
 </tr>
 
