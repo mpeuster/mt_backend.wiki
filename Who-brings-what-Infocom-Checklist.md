@@ -1,18 +1,23 @@
 ## Setup
 
 ```
+LAN:
+====
                       (AP1)         
-                        |
+                        | 1m
 (AP2) <---- 5m ----> Switch <---- 5m ----> (AP3)
-                        |
+                        | 1m
                    (Controller)
 
 
 
-
-                    (Bulb1)
-                       |
-(Bulb2) <--- 5m ---> Power <--- 5m ---> (Bulb3)
+POWER:
+======
+                      (Bulb1, AP1)
+                            |
+(Bulb2, AP2) <--- 5m ---> Power <--- 5m ---> (Bulb3, AP3)
+                            |
+                 (Controller, Switch, ...)
 
 ```
 
