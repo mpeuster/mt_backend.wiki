@@ -76,13 +76,13 @@
 <tr>
 <td>Power multiplier (>= 2port) located at each remote AP (AP+Bulb)</td>
 <td>2</td>
-<td>?</td>
+<td>UPB</td>
 </tr>
 
 <tr>
 <td>Power extension (5m)</td>
 <td>2</td>
-<td>?</td>
+<td>UPB</td>
 </tr>
 
 <tr>
@@ -106,7 +106,7 @@
 <tr>
 <td>Ductape</td>
 <td>1</td>
-<td>-</td>
+<td>UPB</td>
 </tr>
 
 <tr>
@@ -155,7 +155,7 @@
 <tr>
 <td>Presentation Material (needed?)</td>
 <td>?</td>
-<td>?</td>
+<td>POLIMI</td>
 </tr>
 
 <tr>
