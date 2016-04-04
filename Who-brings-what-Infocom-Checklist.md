@@ -56,7 +56,7 @@ POWER:
 <tr>
 <td>Network cable (5m) to 2 remote APs</td>
 <td>2</td>
-<td>?</td>
+<td>POLIMI</td>
 </tr>
 
 
@@ -69,7 +69,7 @@ POWER:
 <tr>
 <td>Switch (>= 5port)</td>
 <td>1</td>
-<td>?</td>
+<td>We buy it there</td>
 </tr>
 
 <tr>
@@ -122,7 +122,7 @@ POWER:
 
 <tr>
 <td>Localization nodes</td>
-<td>?</td>
+<td>5</td>
 <td>POLIMI</td>
 </tr>
 
@@ -134,7 +134,7 @@ POWER:
 
 <tr>
 <td>Localization batteries</td>
-<td>?</td>
+<td>20</td>
 <td>POLIMI</td>
 </tr>
 
