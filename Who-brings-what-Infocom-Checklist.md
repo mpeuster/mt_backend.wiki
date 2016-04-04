@@ -63,7 +63,7 @@ POWER:
 <tr>
 <td>Network cable (1m) to controller and 1 AP</td>
 <td>3</td>
-<td>?</td>
+<td>UPB</td>
 </tr>
 
 <tr>
