@@ -75,7 +75,7 @@ POWER:
 <tr>
 <td>Power multiplier (5port)</td>
 <td>2</td>
-<td>?</td>
+<td>UPB(1) / POLIMI(1)</td>
 </tr>
 
 <tr>
@@ -141,7 +141,7 @@ POWER:
 <tr>
 <td>SIM Card</td>
 <td>1</td>
-<td>BUY/?/UPB</td>
+<td>BUY/UPB</td>
 </tr>
 
 <tr>
@@ -153,13 +153,13 @@ POWER:
 
 <tr>
 <td>USB Hub (we need more than two ports)</td>
-<td>-</td>
+<td>1</td>
 <td>UPB</td>
 </tr>
 
 <tr>
 <td>Presentation Material (needed?)</td>
-<td>?</td>
+<td>1</td>
 <td>POLIMI</td>
 </tr>
 
