@@ -213,6 +213,10 @@ The controller VM contains a preconfigured port forwarding script that connects 
  * LED ctrl: `ping 10.10.10.199`
  * Internet: `ping www.peu-srv.de`
  * (can also be done with ./check.sh in BCG_DEMO)
+2.5 Check SSH connectivity:
+ * `ssh green01`
+ * `ssh green02`
+ * `ssh green03`
 3. Start port forwarding: `./start_ssh_portforewarding.sh` (keep open)
 4. Start iperf server: `./start_ssh_portforewarding.sh ` (keep open)
 5. Start IP forwarding: `sudo ./start_ip_forwarding.sh` (keep open)
