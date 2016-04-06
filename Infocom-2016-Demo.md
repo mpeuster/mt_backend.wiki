@@ -215,9 +215,10 @@ The controller VM contains a preconfigured port forwarding script that connects 
  * (can also be done with ./check.sh in BCG_DEMO)
 3. Start port forwarding: `./start_ssh_portforewarding.sh` (keep open)
 4. Start iperf server: `./start_ssh_portforewarding.sh ` (keep open)
-5. Initialize demo (localization, controller, ...): `./init_demo.sh`
-6. Run POLIMI GUI: Eclipse -> Run -> Laura Manager
-7. (optional) Run UPB Web-GUI: Desktop -> UPB Dashboard (connect button top-right)
+5. Start IP forwarding: `sudo ./start_ip_forwarding.sh` (keep open)
+6. Initialize demo (localization, controller, ...): `./init_demo.sh`
+7. Run POLIMI GUI: Eclipse -> Run -> Laura Manager
+8. (optional) Run UPB Web-GUI: Desktop -> UPB Dashboard (connect button top-right)
 
 # TODOss / Problems
 
